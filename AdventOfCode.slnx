@@ -23,4 +23,5 @@
   <Project Path="Source/Gguc.Aoc.Y2023/Gguc.Aoc.Y2023.csproj" />
   <Project Path="Source/Gguc.Aoc.Y2024/Gguc.Aoc.Y2024.csproj" />
   <Project Path="Source/Gguc.Aoc.Y2025/Gguc.Aoc.Y2025.csproj" />
+  <Project Path="Source/Gguc.Aoc.Y2026/Gguc.Aoc.Y2026.csproj" />
 </Solution>
