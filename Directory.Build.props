@@ -31,7 +31,7 @@
 
   <ItemGroup>
     <PackageReference Include="Autofac" />
-    <PackageReference Include="AutoMapper" />
     <PackageReference Include="NLog" />
+    <PackageReference Include="NLog.Targets.Trace" />
   </ItemGroup>
 </Project>

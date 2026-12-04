@@ -23,7 +23,7 @@ public class Day01 : Day
         ExpectedTest2 = "193050";
 
         ExpectedProd1 = "66505852";
-        ExpectedProd2 = "66505852";
+        ExpectedProd2 = "192262290";
     }
 
     public override void DumpInput()
@@ -97,7 +97,6 @@ public class Day01 : Day
         Debug("DumpData...");
 
         _raw.DumpCollection();
-        _data.DumpCollection();
     }
 }
 

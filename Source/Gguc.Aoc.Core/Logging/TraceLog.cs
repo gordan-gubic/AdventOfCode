@@ -14,7 +14,8 @@ public class TraceLog : ILog
     /// </summary>
     public TraceLog()
     {
-        // System.Diagnostics.Trace.Listeners.Add(new NLogTraceListener());
+        System.Diagnostics.Trace.Listeners.Add(new NLogTraceListener());
+        
         var entry = Assembly.GetEntryAssembly() ?? Assembly.GetExecutingAssembly();
         var classId = entry.GetName().Name;
         this.Info("\n".PadRight(120, '_'));
